@@ -6,6 +6,8 @@ Measure your room, arrange furniture in 3D, and check the fit before moving the 
 
 ## Windows editions
 
+The installer and portable app have passed Windows testing. The first public downloads are pending upload. The browser planner is available now.
+
 | Edition | Choose this if you want |
 | --- | --- |
 | Setup | A per-user installation with Start Menu and desktop shortcuts |
