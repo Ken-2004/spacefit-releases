@@ -6,14 +6,14 @@ Measure your room, arrange furniture in 3D, and check the fit before moving the 
 
 ## Windows editions
 
-The installer and portable app have passed Windows testing. The first public downloads are pending upload. The browser planner is available now.
+Choose one of the two Windows x64 files under **Assets** on the [release page](https://github.com/Ken-2004/spacefit-releases/releases).
 
 | Edition | Choose this if you want |
 | --- | --- |
-| Setup | A per-user installation with Start Menu and desktop shortcuts |
-| Portable | A single executable you can run without installing |
+| **Setup** (`SpaceFit-Setup-…-x64.exe`) | A per-user installation with Start Menu and desktop shortcuts |
+| **Portable** (`SpaceFit-…-portable-x64.exe`) | A single executable you can run without installing |
 
-The Windows downloads are unsigned. Each release includes SHA-256 checksums for both executables.
+The Windows downloads are unsigned. Use `SHA256SUMS.txt` to verify the file you download.
 
 ## Keeping your room
 
